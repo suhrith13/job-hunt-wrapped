@@ -17,7 +17,7 @@ Any static server works, e.g. `python -m http.server 8000`, then open http://loc
 1. Push this folder to a GitHub repo (e.g. `suhrith13/job-hunt-wrapped`).
 2. Cloudflare dashboard → Workers & Pages → Create → Pages → Connect to Git → pick the repo.
 3. Framework preset: None. Build command: (leave empty). Output directory: `/`.
-4. After the first deploy: Custom domains → add `wrapped.suhrithadavi.com` (Cloudflare adds the DNS record if the domain is on Cloudflare).
+4. After the first deploy: Live at https://job-hunt-wrapped.onrender.com (Render static site, publish directory `.`).
 5. Optional: turn on Cloudflare Web Analytics (free, no cookies) to count visitors.
 
 ## Test the engine

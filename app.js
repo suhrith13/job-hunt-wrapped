@@ -2,7 +2,7 @@
 {
   const E = window.WrappedEngine;
   const { Music, VIBES } = window.WrappedMusic;
-  const SITE = 'wrapped.suhrithadavi.com';
+  const SITE = 'job-hunt-wrapped.onrender.com';
   const $ = id => document.getElementById(id);
   const esc = v => String(v == null ? '' : v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const fmt = E.fmt, pct = E.pct;
